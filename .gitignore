@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+backend/.env
+*.env.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Uploaded study files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Frontend / Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
